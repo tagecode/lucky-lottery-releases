@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 下载与发布记录
+    url: https://github.com/tagecode/lucky-lottery-releases/releases
+    about: 获取 Windows、macOS 和 Linux 官方安装包与校验文件。
+  - name: 安装与启动说明
+    url: https://github.com/tagecode/lucky-lottery-releases/blob/main/docs/Installation.md
+    about: 签名提示、系统权限、安装与首次使用步骤。
+  - name: 常见问题
+    url: https://github.com/tagecode/lucky-lottery-releases/blob/main/docs/FAQ.md
+    about: 安装、名单、录屏、数据和导出相关问题。

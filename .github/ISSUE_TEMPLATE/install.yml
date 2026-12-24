@@ -1,0 +1,57 @@
+name: 安装或启动问题
+description: 安装包无法运行、启动报错或系统拦截
+title: "[安装] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先查看安装说明与 FAQ。**请使用测试数据，勿粘贴真实名单、手机号或包含敏感信息的截图。**
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 操作系统
+      options:
+        - Windows 10/11 x64
+        - macOS Apple Silicon
+        - macOS Intel
+        - Linux（Ubuntu 22.04 或兼容发行版）
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: LuckyLottery 版本
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 发生了什么
+      description: 是安装失败、启动闪退，还是被系统拦截？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请写出从下载到问题出现的最小步骤。
+      placeholder: |
+        1. 下载 ...
+        2. 双击 ...
+        3. 看到 ...
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: 错误信息或诊断
+      description: 可粘贴错误提示；“帮助与关于 → 打开诊断工具”可导出诊断信息，上传前请先检查内容。
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私确认
+      options:
+        - label: 我确认没有粘贴真实参与者名单、完整手机号或其他敏感信息。
+          required: true
